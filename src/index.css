@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Bangers&family=Luckiest+Guy&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom branding colors matching Geometric Balance */
+  --color-ninja-dark: #0D0D0D;
+  --color-ninja-charcoal: #1A1A1A;
+  --color-ninja-red: #E63946;
+  --color-ninja-red-hover: #C21E2B;
+  --color-ninja-yellow: #FFD166;
+  --color-ninja-yellow-hover: #EBB84D;
+}
+
+/* Base custom styles to style beautiful scrollbars and ninja effects */
+body {
+  font-family: var(--font-sans);
+  background-color: #0D0D0D;
+  color: #f3f4f6;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0D0D0D;
+}
+::-webkit-scrollbar-thumb {
+  background: #E63946;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C21E2B;
+}
+
+/* Geometric Balance Custom Cards & Buttons - Frameless Modern Design */
+.ninja-card {
+  background-color: #141416;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.6);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ninja-card:hover {
+  box-shadow: 0 20px 40px -10px rgba(230, 57, 70, 0.25);
+  transform: translateY(-4px);
+}
+
+.geom-btn-primary {
+  background: linear-gradient(135deg, #FFD166 0%, #E63946 100%);
+  color: #000000;
+  border: none;
+  border-radius: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+  box-shadow: 0 4px 15px rgba(255, 209, 102, 0.3);
+  transition: all 0.2s ease-in-out;
+}
+
+.geom-btn-primary:hover {
+  background: linear-gradient(135deg, #E63946 0%, #FFD166 100%);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(230, 57, 70, 0.4);
+}
+
+.btn-yellow-red {
+  background: linear-gradient(90deg, #FFD166 0%, #E63946 100%);
+  color: #000000;
+  border: none;
+  border-radius: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+  box-shadow: 0 4px 15px rgba(255, 209, 102, 0.3);
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-yellow-red:hover {
+  background: linear-gradient(90deg, #E63946 0%, #FFD166 100%);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(230, 57, 70, 0.4);
+}
+
+.geom-btn-secondary {
+  background-color: #1a1a1e;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: all 0.2s ease-in-out;
+}
+
+.geom-btn-secondary:hover {
+  background-color: #25252b;
+  color: #FFD166;
+}
+
+/* Splendid custom pulse */
+@keyframes ninjaPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+.animate-ninja-pulse {
+  animation: ninjaPulse 3s infinite ease-in-out;
+}
